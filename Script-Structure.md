@@ -8,7 +8,7 @@
     * Konran/Kanden/PersonaBreak (Player ailments)
     * HPRecover/Counter/Junhudo (Global settings)
     * HP/SP/Burst (Configurable values)
-* All information on this section can be found [here](mission)
+* All information on this section can be found [here](Mission-Section)
 
 ## LIST (Required)
 * The "LIST" section's header contains the `-LIST-` tag.
@@ -18,7 +18,7 @@
     * NmlAtkThrow (Throw)
     * Persona5C (Stand C)
     * HeatUp (Activate Shadow Frenzy)
-* All information on this section can be found [here](list)
+* All information on this section can be found [here](List-Section)
 
 ## KEY (Optional)
 * The "KEY" section's header contains the `-KEY-` tag.
@@ -28,9 +28,9 @@
     * `2 -AB 6` (Input 2AB for 6 frames)
     * `5 - 180` (Wait for 180 frames)
     * `5 -ABC 10` (ABC for 10 frames)
-* All information on this section can be found [here](key)
+* All information on this section can be found [here](Key-Section)
 
 ## EKEY (Optional)
 * The "EKEY" section's header contains the `-EKEY-` tag.
 * This section includes inputs for the enemy AI to execute (Same format as the KEY section).
-* All information on this section can be found [here](key)
+* All information on this section can be found [here](Key-Section)
