@@ -1,5 +1,4 @@
-# Script Structure
-A lesson/trial can have up to 4 unique sections, two of which are required.
+**A lesson/trial can have up to 4 unique sections, two of which are required.**
   
 ## MISSION (Required)
 * The "MISSION" section's header contains the `-MISSION-` tag, as well as the mission's ID (beginning from 1).  
