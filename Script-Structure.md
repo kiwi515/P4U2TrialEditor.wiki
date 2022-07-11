@@ -26,9 +26,9 @@ A lesson/trial can have up to 4 unique sections, two of which are required.
 * This section includes the inputs for the trial demonstration.
 * Key input is split into three parts: stick input, button input, and the duration of the input.
   Some examples:
-    * 2	-AB 6 (Input 2AB for 6 frames)
-    * 5	- 180 (Wait for 180 frames)
-    * 5	-ABC 10 (ABC for 10 frames)
+    * `2 -AB 6` (Input 2AB for 6 frames)
+    * `5 - 180` (Wait for 180 frames)
+    * `5 -ABC 10` (ABC for 10 frames)
 * All information on this section can be found [here](key)
 
 ## EKEY (Optional)
