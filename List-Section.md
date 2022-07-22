@@ -184,3 +184,318 @@ _**NOTE: Modifiers can be stacked**_
 | FinalUltimateBlade | Cross Slash |
 
 ### Yosuke (YO)
+| Action ID | Action Text |
+| --------- | ----------- |
+| ReversalAction | Dodge |
+| KakeagariA | Dash Spring (A) |
+| KakeagariB | Dash Spring (B) |
+| KakeagariAB | Dash Spring (SB) |
+| MoonsaltMoveA | Moonsault (A) |
+| MoonsaltMoveHaseiA | Moonsault (A) |
+| StylishMove | Moonsault (A) |
+| MoonsaltMoveB | Moonsault (B) |
+| MoonsaltMoveHaseiB | Moonsault (B) |
+| MoonsaltMoveAB | Moonsault (SB) |
+| MoonsaltMoveHaseiAB | Moonsault (SB) |
+| MoonsaltSlashA | Crescent Slash (A) |
+| MoonsaltSlashB | Crescent Slash (B) |
+| StylishSlash | Crescent Slash |
+| VSlashC | Flying Flash Cut (C) |
+| VSlashHaseiC | Flying Flash Cut (C) |
+| VSlashD | Flying Flash Cut (D) |
+| VSlashHaseiD | Flying Flash Cut (D) |
+| VSlashCD | Flying Flash Cut (SB) |
+| VSlashHaseiCD | Flying Flash Cut (SB) |
+| WarpLowSlashC | Mirage Slash (C) |
+| WarpLowSlashD | Mirage Slash (D) |
+| PersonaTentarahuC | Tentarafoo (C) |
+| NmlAtkAir2B | Jump ^mCMDAB; |
+| Tatsumaki | Garudyne (C) |
+| TatsumakiD | Garudyne (D) |
+| TatsumakiCD | Garudyne (SB) |
+| StylishTatsumaki | Garudyne (C) |
+| StylishKunai | Flying Kunai (A) |
+| StylishVSlash | Flying Flash Cut (C) |
+| UltimateSukukaja | Sukukaja |
+| UltimateSukukajaC | Sukukaja (C) |
+| UltimateSukukajaD | Sukukaja (D) |
+| UltimateSukukajaCD | Sukukaja (SB) |
+| UltimateKunai | Shippu - Nagareboshi |
+| UltimateKunaiCD | Shippu - Nagareboshi (SB) |
+| Ichigeki | Brave Blade |
+| KunaiHit_C | Flying Kunai (A) |
+| KunaiHit_D | Flying Kunai (B) |
+| KunaiHit_CD | Flying Kunai (SB) |
+| HoldTentarahuC | Tentarafoo (C) |
+| Sukukaja5A | Stand A (Sukukaja) |
+| Sukukaja5A_2nd | Additional A |
+| Sukukaja5A_3rd | Additional A |
+| Sukukaja5A_4th | Additional A |
+| Sukukaja5A_Finish | Additional A |
+| StylishKakeagari | Dash Spring (A) |
+| StylishUltimateKunai | Shippu - Nagareboshi (D) |
+| DamageOver8000 | Inflict over 8000 damage in one combo! |
+| FinalTentarahu | Tentarafoo |
+| WarpLowSlash | Mirage Slash |
+
+### Chie (CE)
+| Action ID | Action Text |
+| --------- | ----------- |
+| ReversalAction | High Counter |
+| ReversalActionBoth | High Counter |
+| ReversalActionAir | High Counter (mid-air) |
+| AbaremakuriA | Rampage (A) |
+| AbaremakuriB | Rampage (B) |
+| AbaremakuriAB | Rampage (SB) |
+| AirAbaremakuriA | Rampage (A) |
+| AirAbaremakuriB | Rampage (B) |
+| AirAbaremakuriAB | Rampage (SB) |
+| NoutenotoshiA | Skull Cracker (A) |
+| NoutenotoshiB | Skull Cracker (B) |
+| NoutenotoshiAB | Skull Cracker (SB) |
+| 100inchPunchA | Herculean Strike (A) |
+| 100inchPunchB | Herculean Strike (B) |
+| 100inchPunchAB | Herculean Strike (SB) |
+| DragonKickC | Dragon Kick (C) |
+| DragonKickD | Dragon Kick (D) |
+| DragonKickCD | Dragon Kick (SB) |
+| AirDragonKickC | Dragon Kick (C) |
+| AirDragonKickD | Dragon Kick (D) |
+| AirDragonKickCD | Dragon Kick (SB) |
+| PersonaKokutengekiC | Black Spot (C) |
+| PersonaKokutengekiD | Black Spot (D) |
+| PersonaKokutengekiCD | Black Spot (SB) |
+| PersonaGodHandC | God's Hand (C) |
+| PersonaGodHandD | God's Hand (D) |
+| PersonaGodHandCD | God's Hand (SB) |
+| UltimateCharge | Power Charge  |
+| UltimateChargeA | Power Charge (A) |
+| UltimateChargeB | Power Charge (B) |
+| meteoHit_C | Agneyastra (C) |
+| meteoHit_D | Agneyastra (D) |
+| Ichigeki | Galactic Punt |
+| Stylish100inchPunch | Herculean Strike (A) |
+| StylishDragonKick | Dragon Kick (C) |
+| StylishAbaremakuri | Rampage (A) |
+| StylishNoutenotoshi | Skull Cracker (A) |
+| StylishGodHand | God's Hand (D) |
+| StylishGodHandC | God's Hand (C) |
+| StylishmeteoHit | Agneyastra (C) |
+| PersonaHit_5C | Stand C |
+| PersonaHit_2C | Crouch C |
+| PersonaAir8D | Jump \xc2\x91 + D |
+| FinalGodHand | God's Hand |
+| FinalAbaremakuri | Rampage |
+| Final100inchPunch | Herculean Strike |
+| FinalNoutenotoshi | Skull Cracker |
+| FinalMeteo | Agneyastra |
+| FinalDragonKick | Dragon Kick |
+| FinalKokutengeki | Black Spot |
+| Persona2D2nd | Additional Attack |
+| Persona2D2ndi | ^mCMDD; |
+| HoldDragonKick | Dragon Kick (D) |
+| HoldDragonKicki | Hold ^mCMDA; then release at S Hold Lv1 |
+| HitCountOver80 | Perform a 80+ hit Combo! |
+
+### Yukiko (YU)
+| Action ID | Action Text |
+| --------- | ----------- |
+| Sensu_5B | Stand B |
+| Sensu_5B2nd | Additional B |
+| Sensu_2B | Crouch B |
+| Sensu_Air5B | Jump B |
+| ReversalAction | Dia |
+| LandAgiA | Agi (A) |
+| LandAgiB | Agi (B) |
+| LandAgirao | Agi (SB) |
+| AirAgiA | Agi (A) |
+| AirAgiB | Agi (B) |
+| AirAgirao | Agi (SB) |
+| AgishotA | Agi (Explosion) |
+| AgishotB | Agi (Explosion) |
+| AgishotAB | Agi (Explosion) |
+| AgishotAB2nd | Agi (Explosion) |
+| MaharagiC | Maragi (C) |
+| MaharagiD | Maragi (D) |
+| Maharagion | Maragi (SB) |
+| Maharagi | Maragi |
+| FireBoosterC | Fire Boost |
+| FireBoosterD | Fire Break |
+| FireBoosterCD | Fire Amp |
+| PersonaFireAttackA | Flame Dance (A) |
+| PersonaFireAttackB | Flame Dance (B) |
+| PersonaFireAttackAB | Flame Dance (SB) |
+| PersonaFireBirdA | Phoenix Flame Swirl (A) |
+| PersonaFireBirdB | Phoenix Flame Swirl (B) |
+| PersonaFireBirdAB | Phoenix Flame Swirl (SB) |
+| AgidineC | Agidyne (C) |
+| AgidineD | Agidyne (D) |
+| AgidineCD | Agidyne (SB) |
+| MaharagidineC_Frontfire_col | Maragidyne (C) |
+| MaharagidineC_Backfire_col | Maragidyne (C) |
+| MaharagidineD_Frontfire_col | Maragidyne (D) |
+| MaharagidineD_Backfire_col | Maragidyne (D) |
+| MaharagidineCD_Frontfire_col | Maragidyne (SB) |
+| MaharagidineCD_Backfire_col | Maragidyne (SB) |
+| PersonaIchigeki | Full Bloom |
+| StylishAgi | Agi (A) |
+| StylishFire | Flame Dance (B) |
+| StylishAgidine | Agidyne (C) |
+| HoldMaharagi | Maragi (C) |
+| DamageOver10000 | Inflict over 10000 damage in one combo! |
+| FinalAgi | Agi  |
+| FinalBird | Phoenix Flame Swirl |
+
+### Kanji (KA)
+| Action ID | Action Text |
+| --------- | ----------- |
+| fukidashi | Stand B |
+| fukidashi_Tame | Stand B (charged) |
+| ReversalAction | What a Pain! |
+| BusterAttackA | Cruel Attack (ground A) |
+| BusterAttackB | Cruel Attack (B) |
+| BusterAttackAB | Cruel Attack (SB) |
+| AirBusterAttackA | Cruel Attack (A) |
+| AirBusterAttackB | Cruel Attack (B) |
+| AirBusterAttackAB | Cruel Attack (SB) |
+| OiuchiA | Added Cruel Attack (A) |
+| OiuchiB | Added Cruel Attack (B) |
+| OiuchiAB | Added Cruel Attack (SB) |
+| PersonaAssaultC | Primal Force (C) |
+| PersonaAssaultD | Primal Force (D) |
+| PersonaAssaultCD | Primal Force (SB) |
+| PCommandNageC | This'll Hurt! (C) |
+| PersonaAntiAirC | Gotcha! (C) |
+| PersonaAntiAirD | Gotcha! (D) |
+| PAntiAirNageCD | Gotcha! (SB) |
+| AirMountA | Bet Ya Can't Take This! (A) |
+| AirMountB | Bet Ya Can't Take This! (B) |
+| AirMountAB | Bet Ya Can't Take This! (SB) |
+| UltimateCriticalCombo | Ass Whoopin', Tatsumi-Style |
+| UltimateCriticalComboA | Ass Whoopin', Tatsumi-Style (A) |
+| UltimateCriticalComboB | Ass Whoopin', Tatsumi-Style (B) |
+| UltimateCriticalComboAB | Ass Whoopin', Tatsumi-Style (SB) |
+| UltimateThrow | Burn To A Crisp!! (C) |
+| UltimateThrowBoth | Burn To A Crisp!! |
+| UltimateThrowD | Burn To A Crisp!! (D) |
+| UltimateThrowCD | Burn To A Crisp!! (SB) |
+| Ichigeki | The Man Series: Brofist |
+| StylishBusterAttack | Cruel Attack (ground A) |
+| StylishAirBusterAttack | Cruel Attack (A) |
+| StylishCriticalCombo | Ass Whoopin', Tatsumi-Style |
+| HoldPCommandNage | This'll Hurt! (D) |
+| DamageOver9000 | Inflict over 9000 damage in one combo! |
+| AirMountFinal | Bet Ya Can't Take This!  |
+
+### Teddie (KU)
+| Action ID | Action Text |
+| --------- | ----------- |
+| AtemiSmoke | Teddie Decoy |
+| ScrewDriverA | Bearscrew (A) |
+| ScrewDriverB | Bearscrew (B) |
+| ScrewDriverAB | Bearscrew (SB) |
+| AirScrewDriverA | Bearscrew (A) |
+| AirScrewDriverB | Bearscrew (B) |
+| AirScrewDriverAB | Bearscrew (SB) |
+| MoudokuTsumeA | Puppeteddie (A) |
+| MoudokuTsumeB | Puppeteddie (B) |
+| MoudokuTsumeAB | Puppeteddie (SB) |
+| AirMoudokuTsumeA | Puppeteddie (A) |
+| TvHit_C | Teddivision (C) |
+| TvHit_D | Teddivision (D) |
+| TvHit_CD | Teddivision (SB) |
+| TVWarpC | Teddie Warp (C) |
+| TVWarpD | Teddie Warp (D) |
+| TVWarpCD | Teddie Warp (SB) |
+| TsubureruKumaA | 2D Teddie (A) |
+| UltimateItem | Mystery Teddie SP |
+| UltimateItem_hatudou | Mystery Teddie SP |
+| UltimateItemAB | Mystery Teddie SP (SB) |
+| AirUltimateItemAB | Mystery Teddie SP (SB) |
+| UltimateItemABset | Mystery Teddie SP (SB) |
+| MissileC | Tomahawk (C) |
+| MissileD | Tomahawk (D) |
+| MissileCD | Tomahawk (SB) |
+| AirMissileC | Mid-Air Tomahawk (C) |
+| AirMissileD | Mid-Air Tomahawk (D) |
+| AirMissileCD | Mid-Air Tomahawk (SB) |
+| MissileBomb | Tomahawk (Explosion) |
+| UltimateGorogoroTamaC | Circus Bear (C) |
+| UltimateGorogoroTamaD | Circus Bear (D) |
+| UltimateGorogoroTamaCD | Circus Bear (SB) |
+| UltimateNihilA | Nihil Hand (A) |
+| UltimateNihilB | Nihil Hand (B) |
+| UltimateNihilAB | Nihil Hand (SB) |
+| ShadowKuma | Extra Attack |
+| Ichigeki | Kamui Kablooey |
+| Item_kazaguruma | Stand D (Pinwheel) |
+| Item_agni | Stand D (Heavy-Armor Agni) |
+| Item_drumkan | Stand D (Oil Drum) |
+| Item_dryice | Stand D (Dry Ice) |
+| Item_varunana | Stand D (Mobile Model Varna) |
+| DamageOver10000 | Inflict over 10000 damage in one combo! |
+| StylishAirDriver | Bearscrew (B) |
+| StylishDriver | Bearscrew (A) |
+| StylishMissile | Tomahawk (C) |
+| StylishNihil | Nihil Hand (A) |
+| AirChudan | Air All-Out Attack |
+| HoldTv_D | Teddivision (D) |
+| FinalNihil | Nihil Hand |
+
+### Naoto (NA)
+| Action ID | Action Text |
+| --------- | ----------- |
+| ReversalAction | Shield of Justice |
+| ImpactReversal | Counter Shot |
+| ReversalActionBDash | Safety |
+| BanditRevolverA | Double Fangs (A) |
+| BanditRevolverB | Double Fangs (B) |
+| BanditRevolverAB | Double Fangs (SB) |
+| AirBanditRevolverA | Double Fangs (A) |
+| AirBanditRevolverB | Double Fangs (B) |
+| AirBanditRevolverAB | Double Fangs (SB) |
+| KamaeA | Aim (A) |
+| KamaeB | Aim (B) |
+| KamaeAB | Aim (SB) |
+| DanganHit_Mae | Snipe (Front) |
+| DanganHit_Ue | Snipe (Anti-Air) |
+| DanganHit_Shita | Snipe (Ricochet) |
+| DanganLastAB | Snipe (SB) |
+| DanganLastA | Snipe (Front) |
+| DanganLastB | Snipe (Anti-Air) |
+| DanganD | Snipe (D) |
+| TrapC | Hair-Trigger Megido (C) |
+| TrapD | Hair-Trigger Megido (D) |
+| TrapCD | Hair-Trigger Megido (SB) |
+| AirTrapCD | Hair-Trigger Megido (SB) |
+| PersonaAssaultC | Blight (C) |
+| PersonaAssaultD | Blight (D) |
+| PersonaAssaultCD | Blight (SB) |
+| DanganKakushiA | Anti-S SP Pistol \xc2\xb1 |
+| DanganKakushiB | Anti-S SP Pistol \xc2\xb2 |
+| DanganKakushiAB | Anti-S SP Pistol (SB) |
+| HamaonKill | Hamaon (C) |
+| MudoonKill | Mudoon (D) |
+| Mudoon | Mudoon (D) |
+| HamaonCDKill | Hamaon (SB) |
+| DanganUltimate | Raid (A) |
+| DanganUltimateAB | Raid (SB) |
+| UltimateWalkingShotKickC | Critical Shot (C) |
+| UltimateWalkingShotKickD | Critical Shot (D) |
+| Ichigeki_Atk | Judge of Hell |
+| HoldPAssault | Blight (D) |
+| StylishBandit | Double Fangs (A) |
+| StylishDangan | Additional A |
+| StylishKakushi | Anti-S SP Pistol \xc2\xb1 |
+| DanganUltimateTama | Raid (A) |
+| ShagekiD | Cancel Aim |
+| PersonaThrowC | Throw Follow-Up |
+| Persona2CHold | Crouch C (Delayed) |
+| DamageOver10000 | Inflict over 10000 damage in one combo! |
+| StylishKamaeB | Aim (B) |
+| HitCountOver65 | Perform a 65+ hit Combo! |
+| Final | Double Fangs |
+
+### Naoto (NA)
+| Action ID | Action Text |
+| --------- | ----------- |
