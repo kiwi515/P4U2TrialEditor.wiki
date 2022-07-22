@@ -496,6 +496,44 @@ _**NOTE: Modifiers can be stacked**_
 | HitCountOver65 | Perform a 65+ hit Combo! |
 | Final | Double Fangs |
 
-### Naoto (NA)
+### Mitsuru (MI)
 | Action ID | Action Text |
 | --------- | ----------- |
+| NmlAtk5A4th | Additional A |
+| NmlAtk5A5th | Additional A |
+| NmlAtk2A2nd | Crouch A |
+| 5Dhikiyose | Additional D |
+| 2Dhikiyose | Additional D |
+| Air5Dhikiyose | Additional D |
+| ReversalAction | Getsu-ei |
+| ReversalActionAir | Getsu-ei |
+| TosshinA | Coup Droit (A) |
+| TosshinB | Coup Droit (B) |
+| TosshinAB | Coup Droit (SB) |
+| IceMiller_ShotC | Bufula (C) |
+| IceMiller_ShotD | Bufula (D) |
+| IceMiller_ShotCD | Bufula (SB) |
+| TentarahuC | Tentarafoo (C) |
+| TentarahuD | Tentarafoo (D) |
+| TentarahuCD | Tentarafoo (SB) |
+| UltimateRenzokuA | Myriad Arrows (A) |
+| UltimateRenzokuB | Myriad Arrows (B) |
+| UltimateRenzokuAB | Myriad Arrows (SB) |
+| Renzokufull | Myriad Arrows (fully charged) |
+| aref_431_colC | Bufudyne (C) |
+| aref_431_colD | Bufudyne (D) |
+| aref_431_colCD | Bufudyne (SB) |
+| UltimateTsuraraThrough | Mabufudyne |
+| UltimateTsuraraThroughCD | Mabufudyne (SB) |
+| Tsurara_ShotC | Additional C |
+| Tsurara_ShotD | Additional D |
+| Ichigeki_Whip | Niflheim |
+| StylishTosshin | Coup Droit (A) |
+| StylishRenzoku | Myriad Arrows (A) |
+| TosshinExtra | Coup Droit |
+| NmlAtk5Btame | Stand B (fully charged) |
+| NmlAtk2Btame | Crouch B (fully charged) |
+| NmlAtk5Ctame | Stand C (fully charged) |
+| HoldTentarahu | Tentarafoo (D) |
+| HitCountOver140 | Perform a 140+ hit combo! |
+| FinalRenzoku | Myriad Arrows |
