@@ -33,7 +33,8 @@ _**NOTE: Modifiers can be stacked**_
       * This is why its name is overridden with `HeatUp` (`"CxXX_HeatUp"` -> "Activate Shadow Frenzy")
 
 ## List of Actions
-### Common Actions (Use `c` modifier)
+### Common Actions
+**NOTE: (Use `c` modifier)**
 | Action ID | Action Text |
 | --------- | ----------- |
 | _Freeze | ^mCMD4;^mCMD6 repeatedly when Frozen |
