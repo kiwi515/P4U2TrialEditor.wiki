@@ -541,4 +541,4 @@ _**NOTE: Modifiers can be stacked**_
 
 ### Other
 I haven't finished making these tables, you can see the list of actions here in code: https://github.com/kiwi515/P4U2TrialEditor/blob/main/Util/ActionUtil.cs#L50  
-(Ignore the "Cx**" prefixes, but anything with "CxXX" requires the common (`c`) modifier)
+(Ignore the "Cx**" prefixes when typing names into the editor, but anything with "CxXX" requires the common (`c`) modifier)
